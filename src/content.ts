@@ -28,7 +28,7 @@ export const projects: Project[] = [
       "This responsive personal site, built with React, TypeScript, Vite and Tailwind CSS.",
     year: 2026,
     tags: ["react", "typescript"],
-    url: "https://github.com/ryanbundhoo7-arch/portfolio",
+    url: "https://github.com/ryanbundhoo7-arch/my-portfolio",
   },
   {
     slug: "super-board",
