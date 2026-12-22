@@ -5,6 +5,7 @@ A personal portfolio site for Ryan Bundhoo, built as a single-page React app.
 ## What it is
 
 The site presents:
+
 - an about section
 - a projects section with tag filtering
 - a contact form
