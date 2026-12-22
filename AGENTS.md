@@ -41,6 +41,7 @@ npm run test
 
 - Keep changes small and consistent with existing code style and structure.
 - Keep site copy/data in `src/content.ts`; do not hardcode personal/project text in components.
+- `content/types.ts` defines fixed shapes (e.g. `Profile` fields are fixed). Never edit it; if you need new copy, add a new export in `src/content.ts` and render it without changing type definitions.
 - Use TypeScript and existing React patterns (`.tsx` function components, typed props).
 - Use Tailwind utility classes for styling; global CSS lives in `src/index.css`.
 - Do not add ESLint disable comments (`eslint.config.js` disallows inline config).
@@ -53,6 +54,10 @@ These are course-owned files/folders provided by Holberton (`hbtn pull`):
 
 - `.hbtn/` (course metadata)
 - `tests_hbtn/` (course test suite)
+
+Also do not touch:
+
+- `content/types.ts` (fixed content schema; do not add/remove/rename fields)
 
 Also avoid changing generated/dependency folders:
 
